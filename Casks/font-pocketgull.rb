@@ -1,6 +1,6 @@
 cask "font-pocketgull" do
-  version "4.0.1"
-  sha256 "2f0d9342f436d92a36681a4136a9c6d407e3ceec74306f5517043af5df8d6ab6"
+  version "4.1.0"
+  sha256 "7ddffc49ebba3a8e2111021b503922737f6362e0923774d3b96dbe162beed9e3"
 
   url "https://github.com/pocketgull-app/pocketgull-font/releases/download/v#{version}/pocketgull-typeface-v#{version}.zip"
   name "PocketGull"
@@ -8,6 +8,8 @@ cask "font-pocketgull" do
   homepage "https://font.pocketgull.app/"
 
   font "fonts/ttf/PocketGull-ASL.ttf"
+  font "fonts/ttf/PocketGull-Algo-Bold.ttf"
+  font "fonts/ttf/PocketGull-Algo-Italic.ttf"
   font "fonts/ttf/PocketGull-Algo.ttf"
   font "fonts/ttf/PocketGull-Black.ttf"
   font "fonts/ttf/PocketGull-Bold.ttf"
@@ -40,10 +42,12 @@ cask "font-pocketgull" do
   font "fonts/ttf/PocketGull-Slab-Regular.ttf"
   font "fonts/ttf/PocketGull-Soft-Bold.ttf"
   font "fonts/ttf/PocketGull-Soft-Regular.ttf"
+  font "fonts/ttf/PocketGull-Soft.ttf"
   font "fonts/ttf/PocketGull-VF.ttf"
   font "fonts/ttf/PocketGullMono-Bold.ttf"
   font "fonts/ttf/PocketGullMono-Italic.ttf"
   font "fonts/ttf/PocketGullMono-Regular.ttf"
+  font "fonts/ttf/PocketGullSerif[wght].ttf"
 
   zap :not_required
 end
